@@ -54,17 +54,17 @@ with Runtime("my_project", provider=default_provider()) as runtime:
 Requires **Python 3.9+**.
 
 ```sh
-# Install from PyPI (once published)
-pip install skl-3al
+# Install directly from GitHub
+pip install git+https://github.com/sambitar/skl.git
 
-# Or install from this repository
+# Or install from a local clone
 pip install -e .
 
 # Optional extras for the Flask demo, ASGI server, or packaging tools
 pip install -e '.[demo,server,dev]'
 ```
 
-> The PyPI distribution is `skl-3al`; the Python import is `skl`. Installing it also provides the `skl-skill`, `skl-lint`, and `skl-agent` CLI tools.
+> The package distribution name is `skl-3al`; the Python import is `skl`. Installing it also provides the `skl-skill`, `skl-lint`, and `skl-agent` CLI tools.
 
 ---
 
@@ -354,8 +354,8 @@ skl-agent print                    # Print the skill to stdout
 Or run without installing globally using `pipx` or `uvx`:
 
 ```sh
-pipx run --spec skl-3al skl-agent install
-uvx --from skl-3al skl-agent install
+pipx run --spec git+https://github.com/sambitar/skl.git skl-agent install
+uvx --from git+https://github.com/sambitar/skl.git skl-agent install
 ```
 
 ---
