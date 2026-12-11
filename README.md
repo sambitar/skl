@@ -2,6 +2,7 @@
 
 **Embed model-backed agents in Python applications the same way you use any other library — with typed contracts, zero runtime dependencies, and host-owned side effects.**
 
+[![CI](https://github.com/sambitar/skl/actions/workflows/ci.yml/badge.svg)](https://github.com/sambitar/skl/actions/workflows/ci.yml)
 [![PyPI version](https://img.shields.io/pypi/v/skl-3al.svg)](https://pypi.org/project/skl-3al/)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
