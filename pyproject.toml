@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skl-3al"
+description = "Agent as a Library: embed model-backed skills in Python applications"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "SKL contributors"}]
+keywords = ["agents", "llm", "skills", "ai", "agent-library"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+dynamic = ["version"]
+
+[project.optional-dependencies]
+demo = ["flask>=2.2"]
+server = ["uvicorn>=0.20"]
+dev = ["build>=1.2", "twine>=5"]
+
+[project.scripts]
+skl-skill = "skl.creator:main"
+skl-agent = "skl.agent_skill:main"
+skl-lint = "skl.lint:main"
+
+[project.urls]
+Homepage = "https://github.com/sambitar/skl"
+Repository = "https://github.com/sambitar/skl"
+Issues = "https://github.com/sambitar/skl/issues"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["skl*"]
+
+[tool.setuptools.package-data]
+skl = ["*.md"]
+
+[tool.setuptools.dynamic]
+version = {attr = "skl.version.__version__"}

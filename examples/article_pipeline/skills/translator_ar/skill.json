@@ -1,0 +1,41 @@
+{
+  "apiVersion": "skl/v1",
+  "name": "translator_ar",
+  "version": "0.1.0",
+  "description": "Translate an article into Modern Standard Arabic.",
+  "model": null,
+  "mode": "json",
+  "input": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "article": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "title",
+      "article"
+    ]
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "article": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "title",
+      "article"
+    ]
+  },
+  "tools": [],
+  "examples": [],
+  "evals": []
+}

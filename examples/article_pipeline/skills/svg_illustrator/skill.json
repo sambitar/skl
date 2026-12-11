@@ -1,0 +1,37 @@
+{
+  "apiVersion": "skl/v1",
+  "name": "svg_illustrator",
+  "version": "0.1.0",
+  "description": "Illustrate an article with a standalone SVG.",
+  "model": null,
+  "mode": "json",
+  "input": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "article": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "title",
+      "article"
+    ]
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "svg": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "svg"
+    ]
+  },
+  "tools": [],
+  "examples": [],
+  "evals": []
+}

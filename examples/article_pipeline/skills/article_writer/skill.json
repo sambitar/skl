@@ -1,0 +1,37 @@
+{
+  "apiVersion": "skl/v1",
+  "name": "article_writer",
+  "version": "0.1.0",
+  "description": "Write a short article about a topic.",
+  "model": null,
+  "mode": "json",
+  "input": {
+    "type": "object",
+    "properties": {
+      "topic": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "topic"
+    ]
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "article": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "title",
+      "article"
+    ]
+  },
+  "tools": [],
+  "examples": [],
+  "evals": []
+}
