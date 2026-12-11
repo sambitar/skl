@@ -2,6 +2,7 @@
 
 **Embed model-backed agents in Python applications the same way you use any other library — with typed contracts, zero runtime dependencies, and host-owned side effects.**
 
+[![PyPI version](https://img.shields.io/pypi/v/skl-3al.svg)](https://pypi.org/project/skl-3al/)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](pyproject.toml)
@@ -54,8 +55,8 @@ with Runtime("my_project", provider=default_provider()) as runtime:
 Requires **Python 3.9+**.
 
 ```sh
-# Install directly from GitHub
-pip install git+https://github.com/sambitar/skl.git
+# Install from PyPI
+pip install skl-3al
 
 # Or install from a local clone
 pip install -e .
@@ -64,7 +65,7 @@ pip install -e .
 pip install -e '.[demo,server,dev]'
 ```
 
-> The package distribution name is `skl-3al`; the Python import is `skl`. Installing it also provides the `skl-skill`, `skl-lint`, and `skl-agent` CLI tools.
+> The PyPI package is `skl-3al`; the Python import is `skl`. Installing it also provides the `skl-skill`, `skl-lint`, and `skl-agent` CLI tools.
 
 ---
 
@@ -354,8 +355,8 @@ skl-agent print                    # Print the skill to stdout
 Or run without installing globally using `pipx` or `uvx`:
 
 ```sh
-pipx run --spec git+https://github.com/sambitar/skl.git skl-agent install
-uvx --from git+https://github.com/sambitar/skl.git skl-agent install
+pipx run --spec skl-3al skl-agent install
+uvx --from skl-3al skl-agent install
 ```
 
 ---
